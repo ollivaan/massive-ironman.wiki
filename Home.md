@@ -5,6 +5,15 @@
 3. ???
 4. Opintopisteitä
 
+# Aikataulu
+
+* 15.12. klo 14-16 luokassa D122 Aloitusluento
+* 18.12. klo 22:00 Ensimmäisen viikkoraportin ja suunnitelman deadline
+* 27.12. klo 23:59 Toisen viikon raportin deadline
+* 3.1. klo 23:59 Kolmannen viikon raportin deadline
+* x.1., Demotilaisuudet (ilmoitetaan myöhemmin)
+* 10.1. klo 23:59 Lopullinen palautus, eli "miten meni noin niinku omasta mielestä"
+
 # Viikottaiset palautukset
 
 Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|viikkoraportti]]), ensimmäisellä viikolla myös suunnitelma ([[ohjeet|suunnitelma]]) ja viimeisen viikon jälkeen lopullinen dokumentaatio.
