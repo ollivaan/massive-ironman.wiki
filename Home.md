@@ -1,0 +1,27 @@
+# Tervetuloa! Neljä vaihetta menestykseen
+
+1. Forkkaa tämä repo itsellesi
+2. Leiki legoilla, tee robotti ja dokumentaatio
+3. ???
+4. Opintopisteitä
+
+# Viikottaiset palautukset
+
+Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|viikkoraportti]]), ensimmäisellä viikolla myös suunnitelma ([[ohjeet|suunnitelma]]) ja viimeisen viikon jälkeen lopullinen dokumentaatio.
+
+Viikkopalautukset tehdään GitHubin Pull Request -toiminnolla. Jotta saat palautukset toimimaan, tulee oman repositoriosi olla fork tästä repositoriosta! Tee pull request menemällä oman forkkisi etusivulle ja valitsemalla oikealta Pull Requests. Laita otsikoksi esim. "Viikko 1 palautus".
+
+## Hups, en tehnyt forkkia, vaan kokonaan erillisen repon
+
+Ei hätää, lähetä jollekin ohjaajalle sähköpostia pull requestin sijaan. Laita kuitenkin kaikki dokumentaatio GitHubiin, sen paikka ei ole sähköpostissa!
+
+# Kurssin suorittaminen
+
+Kukin osallistuja tekee oman robottinsa. Ryhmätyö on mahdollista, jos aihepiiri sen sallii.
+
+Kurssin suorittamiseen vaaditaan:
+* Ohjelman kirjoittaminen robotille
+* Ohjelmaa suorittavan robotin rakentaminen
+* Koodin sekä robotin rakenteen suunnittelu, toiminnan dokumentointi ja testaaminen
+* Lyhyen viikottaisen raportin kirjoittaminen
+* Robotin esittely muille osallistujille kurssin lopussa
