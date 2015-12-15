@@ -5,6 +5,14 @@
 3. ???
 4. Opintopisteitä
 
+# Ohjauspaja
+
+Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
+
+* Ke 16.12. klo 13-15
+* To 17.12. klo 14-16
+* Pe 18.12. klo 12-14
+
 ## Ohjeita
 
 * [[Ohjelmointiympäristö|ympäristö]]
