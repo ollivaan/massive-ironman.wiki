@@ -5,6 +5,17 @@
 3. ???
 4. Opintopisteitä
 
+## Ohjeita
+
+* [[Ohjelmointiympäristö|ympäristö]]
+* [[Suunnitelman tekeminen|suunnitelma]]
+* [[Viikkoraportin kirjoittaminen|viikkoraportti]]
+* [[Testaaminen|testaaminen]]
+* [[Arvosteluperusteet|arvostelu]]
+* [[Esimerkkiaiheita|esimerkit]]
+* [Esimerkkidokumentti](http://www.cs.helsinki.fi/u/jgpyykko/esimerkkidokumentti.pdf)
+* [Git-ohje](http://javalabra.github.io/Javalabra2014-2/#/pages/ohjeet/Git-ohje.md)
+
 # Aikataulu
 
 * 15.12. klo 14-16 luokassa D122 Aloitusluento
