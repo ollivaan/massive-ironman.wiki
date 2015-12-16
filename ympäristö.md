@@ -1,6 +1,6 @@
 #RojbOS
 
-Jouko Strömmerin kasaama Linux distro, jolta löytyy kaikki tarvittava NXT:n ohjelmoinnin aloittamiseen.
+Jouko Strömmerin kasaama Linux distro, jolta löytyy kaikki tarvittava NXT:n ohjelmoinnin aloittamiseen. (EV3:lla LejOS toimii ilman RojbOS ympäristöä, hyvät ohjeet löytyy mm. täältä: [Getting started with leJOS EV3](http://sourceforge.net/p/lejos/wiki/Getting%20started%20with%20leJOS%20EV3/)
 
 ##tikun luonti
 
