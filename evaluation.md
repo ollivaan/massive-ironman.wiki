@@ -1,41 +1,41 @@
-# Yhteensä 60 pistettä
+# Altogether 60 points
 
-## Aihe (3 p)
-    	Laajuus             	3       -Osa pojoista robosta ja koodista. työtaakka
+## Subject (3 p)
+    	Extent             	         3       -Some points come from the actual robot and the idea of it. 
 
-## Dokumentaatio (15 p)
-        Suunnitelma             3
-        Viikkoraportit          3       -1p/viikko        
-        Demo                    2
-        Loppuraportti           4       -ohjelman rakenne ja ratkaisut, puutteiden analyysi 
-        Käyttö/rakennusohje     3
+## Documentation (15 p)
+        The plan                      3
+        Weekly reports                3       -1p/week        
+        Demo                          2
+        Final report                  4       -The structure of the program and solutions made. Analysing the possible shortcomings.
+        Manual/building manual        3
 
-## Robotti (12 p)
-    	Rakenteen omaperäisyys  3   	-Jos ei vain kopioinut ohjeita, tai muuten
-    	Rakenteen toimivuus 	6   	-Jos robotti toimii koodin kanssa yhteistyössä
-    	Rakenteen soveltuvuus   3   	-Robotin rakenne valittu sopivaksi tehtävään
+## Robot (12 p)
+    	Structures creativity        3   	-Not just copied from the Internet
+    	Structures functionality     6   	-If the robot works with the code hand in hand
+    	Structures suitability       3   	-The robots structure will help accomplishing the task
 
-## Koodi (24 p)
-    	Koodin laajuus      	4   	-Tarpeeksi työtä.
-    	Selkeys             	3   	-Kommentit, sisennykset, luettavuus, muuttujanimet
-    	Soveltuvuus         	4   	-Koodi sopivaa, tekee mitä piti.
-    	Vikasietoisuus      	2   	-Ottaa kantaa vaikeisiin olosuhteisiin, varautuu virhetilanteisiin
-    	Bugittomuus         	2   	-Yleinen bugittomuus
-    	Rakenne                	5   	-Hyvä olio-ohjelmointitapa, tarkoituksenmukaiset luokat, 
-                            	    	 lyhyet metodit
-    	Omaperäisyys        	4   	-Omaa ymmärrettyä koodia, eikä vain esimerkeistä
+## Code (24 p)
+    	Codes extent      	    4   	-Enough of work
+    	Clarity             	3   	-Comments, indentation, readability, variable names
+    	Suitability         	4   	-The code does what it's suppose to
+    	Error handling      	2   	-Is prepared to edge conditions, can recover from malfunction 
+    	Bugless         	    2   	-General functionality is clean 
+    	Structure               5   	-Object Oriented-programming, good classes, 
+                            	    	 short methods
+    	Originality        	    4   	-Own code, not just from the examples
 
-## Testaus (6 p)
-    	Kattavuus           	3   	-tunnistettu kaikki järkevät testauskohteet
-    	Mielekkyys          	3   	-testattu mielekkäitä tapauksia
+## Testing (6 p)
+    	Coverage           	3   	-Recognized all rational testing targets
+    	Sensible          	3   	-Tested sensible cases
 
 
-Hyvä yritys -boonus max 4p (Selkeää vaivannäköä, vaikkei muuten riittäisi, esim. robo ei toimi vaikka muuten hyvin suunniteltu)
+Good try -bonus max 4p (Really used some time and thinking even though the robot didn't work as planned)
 
-# Myöhästymisrangaistus
-* 1 päivä sovitusta
-    * suurin mahdollinen arvosana 4
-* 3 päivää sovitusta
-    * suurin mahdollinen arvosana 2, -10 p
-* enemmän
-    * suurin mahdollinen arvosana 1, -15 p
+# Penalty for being late
+* 1 day late
+    * max grade 4
+* 3 days late
+    * max grade 2, -10 p
+* more
+    * max grade 1, -15 p
