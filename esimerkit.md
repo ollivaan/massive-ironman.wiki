@@ -2,3 +2,11 @@
 * Eri värisiä palloja lajitteleva robotti
 * Itsestään taskuun pysäköivä auto
 * Lego-osia lajitteleva robotti
+* Labyrintin ratkaisija
+* Tasapainotteleva robotti
+* Jalkapalloa pelaava robotti
+* Piirturi
+* Rubikin kuution ratkaisija
+* Kolikon lajittelija
+* Esineen muodon skannaaja
+* Muusikko robotti
