@@ -17,12 +17,12 @@ Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
 
 ## Ohjeita
 
-* [[Ohjelmointiympäristö|ympäristö]]
-* [[Suunnitelman tekeminen|suunnitelma]]
-* [[Viikkoraportin kirjoittaminen|viikkoraportti]]
-* [[Testaaminen|testaaminen]]
-* [[Arvosteluperusteet|arvostelu]]
-* [[Esimerkkiaiheita|esimerkit]]
+* [[Ohjelmointiympäristö|1. ympäristö]]
+* [[Suunnitelman tekeminen|2. suunnitelma]]
+* [[Viikkoraportin kirjoittaminen|3. viikkoraportti]]
+* [[Testaaminen|4. testaaminen]]
+* [[Arvosteluperusteet|5. arvostelu]]
+* [[Esimerkkiaiheita|6. esimerkit]]
 * [Esimerkkidokumentti](http://www.cs.helsinki.fi/u/jgpyykko/esimerkkidokumentti.pdf)
 * [Git-ohje](http://javalabra.github.io/Javalabra2014-2/#/pages/ohjeet/Git-ohje.md)
 
@@ -37,7 +37,7 @@ Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
 
 # Viikottaiset palautukset
 
-Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|viikkoraportti]]), ensimmäisellä viikolla myös suunnitelma ([[ohjeet|suunnitelma]]) ja viimeisen viikon jälkeen lopullinen dokumentaatio.
+Jokaisen on palautettava viikottain viikkoraportti ([[ohjeet|3. viikkoraportti]]), ensimmäisellä viikolla myös suunnitelma ([[ohjeet|2. suunnitelma]]) ja viimeisen viikon jälkeen lopullinen dokumentaatio.
 
 Viikkopalautukset tehdään GitHubin Pull Request -toiminnolla. Jotta saat palautukset toimimaan, tulee oman repositoriosi olla fork tästä repositoriosta! Tee pull request menemällä oman forkkisi etusivulle ja valitsemalla oikealta Pull Requests. Laita otsikoksi esim. "Viikko 1 palautus".
 
@@ -76,8 +76,10 @@ Workshop is located in Exactum, next to Unicafe. (BK107)
 
 ## Instructions
 
-* [[Course evaluation|evaluation]]
-* [[Example subjects|example subjects]]
+* [[Robot plan|2. robot plan]]
+* [[Weekly reports|3. weekly report]]
+* [[Course evaluation|5. evaluation]]
+* [[Example subjects|6. example subjects]]
 * [Git-guide](http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
 * more to come...
 
@@ -92,7 +94,7 @@ Workshop is located in Exactum, next to Unicafe. (BK107)
 
 # Weekly reports
 
-Everyone needs to submit a weekly report ([[ohjeet|viikkoraportti]]), a robot plan on the first week ([[ohjeet|suunnitelma]]) and a final documentation after the last week.
+Everyone needs to submit a weekly report ([[instructions|3. weekly report]]), a robot plan on the first week ([[instructions|2. robot plan]]) and a final documentation after the last week.
 
 Weekly submissions are done with pull requests on GitHub. You need to have a fork from this repository to do them. Go to your repository main oage ans choose New Pull Request. Add a subtitle for example "Week 1 submission".
 
