@@ -79,10 +79,11 @@ Workshop is located in Exactum, next to Unicafe. (BK107)
 * [[Environment|1. environment]]
 * [[Robot plan|2. robot plan]]
 * [[Weekly reports|3. weekly report]]
+* [[Testing|4. testing]]
 * [[Course evaluation|5. evaluation]]
 * [[Example subjects|6. example subjects]]
+* [Example document (in Finnish)](http://www.cs.helsinki.fi/u/jgpyykko/esimerkkidokumentti.pdf)
 * [Git-guide](http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
-* more to come...
 
 # Schedule
 
