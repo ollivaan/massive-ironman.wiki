@@ -64,7 +64,7 @@ In english:
 1. Fork this repository
 2. Play with Lego's, build a robot and documentate it
 3. ???
-4. Ger credit
+4. Get credit
 
 # Guidance
 
