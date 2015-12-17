@@ -1,3 +1,5 @@
+English version below.
+
 # Tervetuloa! Neljä vaihetta menestykseen
 
 1. Forkkaa tämä repo itsellesi
@@ -53,3 +55,58 @@ Kurssin suorittamiseen vaaditaan:
 * Koodin sekä robotin rakenteen suunnittelu, toiminnan dokumentointi ja testaaminen
 * Lyhyen viikottaisen raportin kirjoittaminen
 * Robotin esittely muille osallistujille kurssin lopussa
+
+-----------------
+In english:
+
+# Welcome! Four steps to success
+
+1. Fork this repository
+2. Play with Lego's, build a robot and documentate it
+3. ???
+4. Ger credit
+
+# Guidance
+
+Workshop is located in Exactum, next to Unicafe. (BK107)
+
+* Wednesday 16.12. at 13-15
+* Thursday 17.12. at 14-16
+* Friday 18.12. at 12-14
+
+## Instructions
+
+* [[Course evaluation|evaluation]]
+* [[Example subjects|example subjects]]
+* [Git-guide](http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
+* more to come...
+
+# Schedule
+
+* 15.12. at 14-16 in room D122 Beginning lecture
+* 18.12. by 22:00 dealine for first weekly report and robot plan
+* 27.12. by 23:59 deadline for second weeks report
+* 3.1. by 23:59 deadline for third weeks report
+* x.1., Demot (dates and times will be announced later)
+* 10.1. by 23:59 final submission
+
+# Weekly reports
+
+Everyone needs to submit a weekly report ([[ohjeet|viikkoraportti]]), a robot plan on the first week ([[ohjeet|suunnitelma]]) and a final documentation after the last week.
+
+Weekly submissions are done with pull requests on GitHub. You need to have a fork from this repository to do them. Go to your repository main oage ans choose New Pull Request. Add a subtitle for example "Week 1 submission".
+
+## Whoops, did a new repository instead of a fork
+
+No worries, just send an email to one of the course instructors. Use your git repository for all the documentatiosn still, instead of sending them as email and only send the link to the repository.
+
+# Completing the course
+
+Each student creates their own robot. Group work is possible if the robot subject allows it.
+
+To complete the course you need to:
+* Write a program for the robot
+* Build a robot cabable of executing the program
+* Planning, documenting and testing the program and the robot
+* Writing short weekly reports
+* Demonstraiting your robot to the rest of the srudents and instructors at the end of the course
