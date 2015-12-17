@@ -10,3 +10,4 @@
 * Kolikon lajittelija
 * Esineen muodon skannaaja
 * Muusikko robotti
+* Panoramakuvaaja
