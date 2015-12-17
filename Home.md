@@ -76,6 +76,7 @@ Workshop is located in Exactum, next to Unicafe. (BK107)
 
 ## Instructions
 
+* [[Environment|1. environment]]
 * [[Robot plan|2. robot plan]]
 * [[Weekly reports|3. weekly report]]
 * [[Course evaluation|5. evaluation]]
